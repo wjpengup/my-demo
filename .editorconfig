@@ -1,0 +1,27 @@
+# 表明这是 EditorConfig 配置文件（特殊标记，用于识别）
+root = true
+
+# 匹配所有文件（* 表示通配符）
+[*]
+# 字符编码：统一使用 UTF-8
+charset = utf-8
+# 缩进风格：space（空格）或 tab（制表符）
+indent_style = space
+# 缩进宽度：2 个空格
+indent_size = 2
+# 换行符：LF（Linux/macOS 风格，Windows 也可兼容）
+end_of_line = lf
+# 是否删除行尾多余空格
+trim_trailing_whitespace = true
+# 文件末尾是否保留一个空行
+insert_final_newline = true
+
+# 匹配 .md（Markdown）文件（覆盖上面的配置）
+[*.md]
+# Markdown 中保留行尾空格（用于换行）
+trim_trailing_whitespace = false
+
+# 匹配 .ts 和 .js 文件
+[*.{ts,js}]
+# TypeScript/JavaScript 用 4 个空格缩进
+indent_size = 4

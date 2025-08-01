@@ -1,0 +1,6 @@
+dist/**/*
+node_modules/**/*
+*.min.js
+vite.config.ts
+src/assets/**/*
+*.d.ts

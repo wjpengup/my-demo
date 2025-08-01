@@ -1,0 +1,9 @@
+// src/styles/common.scss
+$primary-color: #42b983; // 全局变量
+$border-radius: 4px;
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

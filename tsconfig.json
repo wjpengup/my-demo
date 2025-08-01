@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ESNext", // 编译后的版本
+    "useDefineForClassFields": true, // 为class的属性提供基于ES6定义器的行为
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], // 指定要包含在编译中的library
+    "allowJs": true, // 允许ts编译器编译js文件
+    "skipLibCheck": true, // 跳过类型声明文件的类型检查
+    "esModuleInterop": false, // es 模块 互操作，屏蔽ESModule和CommonJS之间的差异
+    "allowSyntheticDefaultImports": true, // 允许通过 import x from 'y' 即使模块没有显式指定 default 导出
+    "strict": true, // 开启严格模式
+    "forceConsistentCasingInFileNames": true, // 对文件名称强制区分大小写
+    "module": "ESNext", // 生成代码的模块化标准
+    "moduleResolution": "bundler", // 模块解析（查找）策略
+    "resolveJsonModule": true, // 允许导入扩展名为.json的模块
+    "isolatedModules": true, // 将每个文件作为单独的模块
+    "noEmit": true, // 不生成输出文件 （只进行类型检查）
+    "baseUrl": "./", // 解析非相对模块名称的基准目录
+    "types": ["vite/client", "vue", "@vitejs/plugin-legacy"], // 确保包含插件类型
+    "paths": {
+      "@": ["src"], // 别名
+      "@/*": ["src/*"] // 别名
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.d.ts", "src/**/*.tsx", "src/**/*.vue", "vite.config.ts"], // 包含的文件
+  "exclude": ["node_modules", "dist", "**/*.js"] // 排除的文件
+}
